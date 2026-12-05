@@ -24,6 +24,12 @@ Poniżej znajdziesz aktualnie prowadzone serie. To tutaj najczęściej gości wi
   <a href="https://www.youtube.com/playlist?list=PLFgYulkpILzA" class="playlist-link" target="_blank">Obejrzyj playlistę →</a>
 </div>
 
+<div class="series active">
+  <h3>🟢 Age of Wonders 4</h3>
+  <p>Tym razem gramy rasą zaawansowanych technologicznie czortów, rządzonych przez starożytnego Wampira.</p>
+  <a href="https://www.youtube.com/playlist?list=PLJFiFWcCryXE" class="playlist-link" target="_blank">Obejrzyj playlistę →</a>
+</div>
+
 <div class="series planned">
   <h3>🔵 Planowane serie i krótkie przeglądy gier.</h3>
   <a href="planowane" class="playlist-link">Planowane →</a>
